@@ -1,0 +1,7 @@
+2026-04-09 14:11:29,824 [INFO]    Registros: 5000 | Columnas: ['temperatura', 'velocidad', 'turno', 'producto', 'operador', 'tiempo_ciclo', 'cantidad_producida', 'humedad', 'presion', 'merma_porcentaje']
+2026-04-09 14:11:29,825 [INFO]    Merma promedio: 6.23%
+2026-04-09 14:11:29,831 [INFO]    Train: 4000 | Test: 1000
+2026-04-09 14:11:30,664 [INFO]   MAE: 1.5719
+2026-04-09 14:11:30,664 [INFO]   RMSE: 1.9571
+2026-04-09 14:11:30,665 [INFO]   R2: 0.6747
+2026-04-09 14:11:30,665 [INFO]   MAPE: 6111076881.0202

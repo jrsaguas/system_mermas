@@ -1,0 +1,25 @@
+{
+  "version": "20260409_141130",
+  "fecha_entrenamiento": "2026-04-09T14:11:30.715146",
+  "metricas": {
+    "MAE": 1.5719,
+    "RMSE": 1.9571,
+    "R2": 0.6747,
+    "MAPE": 6111076881.0202
+  },
+  "features_numericas": [
+    "temperatura",
+    "velocidad",
+    "tiempo_ciclo",
+    "cantidad_producida",
+    "humedad",
+    "presion"
+  ],
+  "features_categoricas": [
+    "turno",
+    "producto",
+    "operador"
+  ],
+  "modelo": "XGBoostRegressor",
+  "target": "merma_porcentaje"
+}
